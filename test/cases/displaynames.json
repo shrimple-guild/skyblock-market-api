@@ -52,7 +52,7 @@
 	{
 		"description": "mathematical hoe",
 		"internalName": "THEORETICAL_HOE_CANE_3",
-		"expectedDisplayName": "Turing Sugar Cane Hoe (T3)"
+		"expectedDisplayName": "Turing Sugar Cane Cutter Mk. 3"
 	},
 	{
 		"description": "beastmaster crest",
@@ -108,5 +108,10 @@
 		"description": "admin item",
 		"internalName": "STAR_SWORD_9000",
 		"expectedDisplayName": "Sword of the Stars 9000"
+	},
+	{
+		"description": "the one 5",
+		"internalName": "ULTIMATE_THE_ONE;4",
+		"expectedDisplayName": "The One 4 Enchanted Book"
 	}
 ]

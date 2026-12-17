@@ -91,6 +91,11 @@
 			"description": "shard",
 			"bazaarStock": "SHARD_VORACIOUS_SPIDER",
 			"expectedInternalName": "ATTRIBUTE_SHARD_ARACHNO_RESISTANCE;1"
+		},
+		{
+			"description": "enchantment",
+			"bazaarStock": "ENCHANTMENT_ULTIMATE_THE_ONE_4",
+			"expectedInternalName": "ULTIMATE_THE_ONE;4"
 		}
 	]
 }

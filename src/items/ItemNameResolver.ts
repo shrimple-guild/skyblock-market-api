@@ -80,12 +80,6 @@ export class ItemNameResolver {
 			return `Starred ${cleaned}`
 		}
 
-		// handle mathematical hoes
-		const hoeMatcher = /THEORETICAL_HOE_\w+_(\d)/.exec(itemData.internalname)
-		if (hoeMatcher) {
-			return `${cleaned} (T${hoeMatcher[1]})`
-		}
-
 		// handle skill exp boost pet items
 		const petItemMatcher = /PET_ITEM_(\w+)_SKILL_BOOST_(\w+)/.exec(itemData.internalname)
 		if (petItemMatcher) {
@@ -116,7 +110,7 @@ export class ItemNameResolver {
 
 		// handle enchanted book display names
 		if (cleaned == "Enchanted Book") {
-			const name = TextUtils.toTitleCase(TextUtils.attemptDeromanizeLast(TextUtils.clean(itemData.lore[0])))
+			const name = TextUtils.toTitleCase(TextUtils.attemptDeromanizeLast(TextUtils.clean(itemData.lore[2] ?? "")))
 			return `${name} Enchanted Book`
 		}
 
