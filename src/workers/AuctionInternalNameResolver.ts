@@ -64,8 +64,14 @@ function getTier(tier: string): number {
 			return 4
 		case "MYTHIC":
 			return 5
+		case "DIVINE":
+			return 6
+		case "SPECIAL":
+			return 7
+		case "VERY_SPECIAL":
+			return 8
 		default:
-			throw new Error(`Unknown tier: ${tier}`)
+			return -1
 	}
 }
 
